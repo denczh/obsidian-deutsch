@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10 - Unterricht/2026-12-05.md",
+                "file": "50 - Ressourcen/Unterricht.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-05"
+              "title": "Unterricht"
             }
           }
         ]
@@ -196,6 +196,7 @@
   },
   "active": "c3e76440ce8994ce",
   "lastOpenFiles": [
+    "10 - Unterricht/2026-12-05.md",
     "10 - Lektionen/L001.md",
     "20 - Wortschatz/A11/fragen.md",
     "10 - Lektionen/L002.md",
@@ -230,7 +231,6 @@
     "20 - Wortschatz/A22/programmieren.md",
     "20 - Wortschatz/A22/nutzen.md",
     "20 - Wortschatz/A21/wiederholen.md",
-    "20 - Wortschatz/A21/hängen.md",
-    "20 - Wortschatz/A21/entspannen.md"
+    "20 - Wortschatz/A21/hängen.md"
   ]
 }
