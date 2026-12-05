@@ -8,7 +8,6 @@ verbtyp: stark
 trennbar: false
 translation: cerrar
 cefr: A12
-lektion: L001
 theme:
   - wohnen
 example: Das Museum schließt um achtzehn Uhr, aber der Garten bleibt länger offen.

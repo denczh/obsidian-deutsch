@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: abrir
 cefr: A12
-lektion: L001
 theme:
   - wohnen
 example: Die Bibliothek öffnet erst um zehn, wir müssen noch eine halbe Stunde warten.

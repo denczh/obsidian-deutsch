@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: poner, colocar (tumbado)
 cefr: A12
-lektion: L001
 theme:
   - wohnen
 example: Leg die Papiere bitte auf den Schreibtisch, nicht auf den Boden.

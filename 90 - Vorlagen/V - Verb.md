@@ -9,10 +9,10 @@ verbtyp: regelmäßig
 trennbar: false
 translation: ""
 cefr: A11
-lektion: L001
+unterricht: "{{date:YYYY-MM-DD}}"
 theme: []
 example: ""
-source: voice-session
+source: unterricht
 created: "{{date:YYYY-MM-DD}}"
 ---
 

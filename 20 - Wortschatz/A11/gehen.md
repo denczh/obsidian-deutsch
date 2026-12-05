@@ -8,7 +8,6 @@ verbtyp: stark
 trennbar: false
 translation: ir (a pie), andar
 cefr: A11
-lektion: L001
 theme:
   - alltag
 example: Wir gehen heute Abend ins Kino, wenn das Wetter schlecht bleibt.

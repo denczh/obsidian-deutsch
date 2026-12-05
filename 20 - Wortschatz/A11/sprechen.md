@@ -8,7 +8,6 @@ verbtyp: stark
 trennbar: false
 translation: hablar
 cefr: A11
-lektion: L001
 theme:
   - alltag
 example: Auf der Konferenz sprach sie über die Zukunft der Rechentechnik.

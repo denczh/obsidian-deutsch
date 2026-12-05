@@ -9,7 +9,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: "probar"
 cefr: A12
-lektion: L002
 theme: [essen-trinken]
 example: "Tobias probiert ein kleines Stück."
 source: lektuere

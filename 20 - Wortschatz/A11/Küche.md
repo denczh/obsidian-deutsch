@@ -7,7 +7,6 @@ article: die
 inflection: "Küchen"
 translation: "cocina"
 cefr: A11
-lektion: L002
 theme: [essen-trinken]
 example: "Meine Küche ist zu klein, denkt sie."
 source: lektuere

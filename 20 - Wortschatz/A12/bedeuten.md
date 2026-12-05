@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: significar
 cefr: A12
-lektion: L001
 theme:
   - alltag
 example: Was bedeutet dieses Wort? Ich finde es in keinem Wörterbuch.

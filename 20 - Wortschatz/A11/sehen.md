@@ -8,7 +8,6 @@ verbtyp: stark
 trennbar: false
 translation: ver
 cefr: A11
-lektion: L001
 theme:
   - alltag
 example: Von unserem Balkon aus sieht man die Berge ganz deutlich.

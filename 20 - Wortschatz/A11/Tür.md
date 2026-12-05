@@ -6,7 +6,6 @@ inflection: "Türen"
 pos: noun
 translation: "puerta"
 cefr: A11
-lektion: L001
 theme: [wohnen]
 example: "Meine Tür ist immer geschlossen."
 source: voice-session

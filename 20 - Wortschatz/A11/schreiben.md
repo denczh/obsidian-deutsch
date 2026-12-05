@@ -8,7 +8,6 @@ verbtyp: stark
 trennbar: false
 translation: escribir
 cefr: A11
-lektion: L001
 theme:
   - alltag
 example: Ich schreibe meiner Tante jedes Jahr zu Weihnachten einen Brief.

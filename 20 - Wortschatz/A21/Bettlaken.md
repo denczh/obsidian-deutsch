@@ -6,7 +6,6 @@ inflection: Bettlaken
 pos: noun
 translation: sábana
 cefr: A21
-lektion: L001
 theme:
   - wohnen
 example: Ich sollte das Bettlaken wechseln, es ist schon zwei Wochen drauf.

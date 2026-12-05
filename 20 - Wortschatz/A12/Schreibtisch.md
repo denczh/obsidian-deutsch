@@ -6,7 +6,6 @@ inflection: Schreibtische
 pos: noun
 translation: escritorio
 cefr: A12
-lektion: L001
 theme:
   - wohnen
 example: Mein Schreibtisch steht direkt am Fenster, damit ich Tageslicht habe.

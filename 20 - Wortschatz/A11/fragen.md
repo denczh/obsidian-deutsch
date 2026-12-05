@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: preguntar
 cefr: A11
-lektion: L001
 theme:
   - alltag
 example: Ich muss ihn fragen.

@@ -9,7 +9,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: "cocinar, guisar"
 cefr: A11
-lektion: L002
 theme: [essen-trinken]
 example: "Er kocht nie, aber er isst gern."
 source: lektuere

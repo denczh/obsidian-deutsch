@@ -8,7 +8,6 @@ verbtyp: stark
 trennbar: false
 translation: ayudar
 cefr: A12
-lektion: L001
 theme:
   - alltag
 example: Kannst du mir bitte helfen, den Schrank ins Schlafzimmer zu tragen?

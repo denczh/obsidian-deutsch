@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: true
 translation: guardar, conservar
 cefr: B11
-lektion: L001
 theme:
   - wohnen
 example: Die alten Fotos bewahre ich in einer Schachtel unter dem Bett auf.

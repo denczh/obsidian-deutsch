@@ -9,7 +9,6 @@ verbtyp: stark
 trennbar: false
 translation: "cortar"
 cefr: A21
-lektion: L002
 theme: [essen-trinken]
 example: "Nadia schneidet die Butter in kleine Stücke, weil das Rezept es so sagt."
 source: lektuere

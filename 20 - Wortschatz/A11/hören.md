@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: oír, escuchar
 cefr: A11
-lektion: L001
 theme:
   - alltag
 example: Ich höre gern Radio, während ich in der Küche koche.

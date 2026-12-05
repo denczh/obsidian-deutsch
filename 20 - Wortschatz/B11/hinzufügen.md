@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: true
 translation: añadir, agregar
 cefr: B11
-lektion: L001
 theme:
   - beruf
 example: Zum Schluss fügt man einen Löffel Honig hinzu und rührt gut um.

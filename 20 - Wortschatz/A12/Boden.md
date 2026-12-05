@@ -6,7 +6,6 @@ inflection: Böden
 pos: noun
 translation: suelo
 cefr: A12
-lektion: L001
 theme:
   - wohnen
 example: Der Schlüssel ist mir aus der Tasche gefallen und lag auf dem Boden.

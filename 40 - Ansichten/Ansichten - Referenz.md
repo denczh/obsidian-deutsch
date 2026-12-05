@@ -1,6 +1,6 @@
 ---
 type: reference
-updated: 2026-09-17
+updated: 2026-12-05
 ---
 
 # Views: what each one filters
@@ -13,7 +13,7 @@ rebuild it from the UI with the same filter, or drop the prefix in the file.
 
 | View | Filter | Order |
 |---|---|---|
-| **Aktuelle Lektion** | `lektion == "L002"` | `created` desc |
+| **Nach Unterricht** | `type == "vocab"` and `unterricht` set | `unterricht` desc |
 | **Nach Niveau** | type vocab or grammar | `cefr`, then name |
 | **Nach Thema** | type vocab or grammar | `theme`, then name |
 | **Ohne Beispiel** | `type == "vocab"` and `example` empty | `created` asc |
@@ -26,14 +26,19 @@ studied. `Nicht gesprochen` filtered on `source != "voice-session"` and
 `status == "new"` and listed words that had never come out of the learner's mouth.
 
 Both were deleted with the three fields they read, which only the closing block ever
-wrote → [[Lektionen]]. **A view whose filter names a field nothing writes is not a
+wrote. **A view whose filter names a field nothing writes is not a
 view, it is a queue filling towards nothing** — exactly what `Nicht in Anki` was,
 three days earlier. Deleting them was the honest move; the cost is that the vault no
 longer answers *what do I keep getting wrong.*
 
-**Aktuelle Lektion carries the lesson written inside the file.** When `L003` starts,
-that line gets edited. It is the only thing edited by hand when a lesson changes,
-and `/de lektüre` does it.
+**Nach Unterricht replaced Aktuelle Lektion on 2026-12-05**, when the lesson cycle was
+retired → [[Unterricht]]. It needs no editing when a new class happens, which the old
+one did: it carried the current lesson inside its own filter, and nobody changed it —
+it spent weeks pointing at `L001` while `L002` was open. A view that filters on "has a
+date" and sorts by it cannot go stale that way.
+
+Notes from before 2026-12-05 have no `unterricht` and do not appear there. They are in
+`Nach Niveau` and `Nach Thema` like everything else.
 
 **Nach Niveau groups by `cefr`**, which is the difficulty of the word and not the
 learner's level. It is the view for asking what is there at A11 and what is

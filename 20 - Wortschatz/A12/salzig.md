@@ -7,7 +7,6 @@ article: "-"
 inflection: "-"
 translation: "salado"
 cefr: A12
-lektion: L002
 theme: [essen-trinken]
 example: "Der Kuchen wird süß oder salzig."
 source: lektuere

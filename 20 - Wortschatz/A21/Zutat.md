@@ -7,7 +7,6 @@ article: die
 inflection: "Zutaten"
 translation: "ingrediente"
 cefr: A21
-lektion: L002
 theme: [essen-trinken]
 example: "Ich gehe gleich einkaufen, aber ich verstehe die Zutaten nicht."
 source: lektuere

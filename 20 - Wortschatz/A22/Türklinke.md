@@ -6,7 +6,6 @@ inflection: Türklinken
 pos: noun
 translation: picaporte
 cefr: A22
-lektion: L001
 theme:
   - wohnen
 example: Die Türklinke ist locker, man muss sie kräftig nach unten drücken.

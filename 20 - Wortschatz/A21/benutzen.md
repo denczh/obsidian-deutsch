@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: usar, utilizar
 cefr: A21
-lektion: L001
 theme:
   - alltag
 example: Darf ich dein Telefon benutzen? Mein Akku ist leer.

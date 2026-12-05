@@ -7,7 +7,6 @@ article: "-"
 inflection: "-"
 translation: "por fin, finalmente"
 cefr: A21
-lektion: L002
 theme: [essen-trinken]
 example: "Nach einer Stunde ist der Kuchen endlich fertig."
 source: lektuere

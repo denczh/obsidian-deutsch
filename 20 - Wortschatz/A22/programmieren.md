@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: programar
 cefr: A22
-lektion: L001
 theme:
   - beruf
 example: Er programmiert seit Jahren in C, aber neuerdings arbeitet er lieber mit Rust.

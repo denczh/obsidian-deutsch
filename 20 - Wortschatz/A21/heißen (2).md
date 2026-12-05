@@ -9,7 +9,6 @@ verbtyp: stark
 trennbar: false
 translation: significar, querer decir
 cefr: A21
-lektion: L001
 theme:
   - alltag
 example: Wenn er „vielleicht" sagt, heißt das meistens nein.

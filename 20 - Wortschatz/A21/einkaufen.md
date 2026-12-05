@@ -9,7 +9,6 @@ verbtyp: regelmäßig
 trennbar: true
 translation: "hacer la compra"
 cefr: A21
-lektion: L002
 theme: [essen-trinken]
 example: "Ich gehe gleich einkaufen, aber ich verstehe die Zutaten nicht."
 source: lektuere

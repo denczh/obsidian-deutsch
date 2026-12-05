@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: mirar
 cefr: A12
-lektion: L001
 theme:
   - alltag
 example: Schau mal aus dem Fenster, es hat angefangen zu schneien!

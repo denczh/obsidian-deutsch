@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: aprovechar, usar
 cefr: A22
-lektion: L001
 theme:
   - alltag
 example: Wir sollten das gute Wetter nutzen und einen Spaziergang am See machen.

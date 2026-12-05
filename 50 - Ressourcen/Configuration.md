@@ -1,6 +1,6 @@
 ---
 type: reference
-updated: 2026-09-17
+updated: 2026-12-05
 target_language: German
 known_language: Spanish
 learner: Pedro
@@ -52,26 +52,18 @@ renames it and nothing breaks, as long as it renames it consistently.
 The prefix is the target language's ISO code; the phase names are words in
 `{TARGET}`, so the commands feel like the language being learned.
 
-| Phase | This vault | Spanish-learning fork would use |
-|---|---|---|
-| 1 | `/de lektüre` | `/es lectura` |
-| 2 | `/de studium` | `/es estudio` |
-| 3 | `/de vorlesen` | `/es lectura en voz` |
-| 4 | `/de gramatik` | `/es gramatica` |
-| 5 | `/de commit` | `/es commit` |
-| — | `/de fertig` | `/es hecho` |
-
-The last one is not a phase: it is how a phone phase gets marked as done →
-[[Kommando - Fertig]]. The skill that routes them is named after the prefix.
+There are none any more. The five `/de` commands and the skill that routed them were
+retired on 2026-12-05 with the cycle they drove → [[Unterricht]]. A fork inherits a
+vault and one instruction note, not a command set.
 
 ### Folder names
 
 Also in `{TARGET}`:
 
 ```
-00 - Start        10 - Lektionen     10 - Sitzungen
-20 - Wortschatz   30 - Grammatik     40 - Ansichten
-50 - Ressourcen   90 - Vorlagen
+00 - Start        10 - Unterricht    20 - Wortschatz
+30 - Grammatik    40 - Ansichten     50 - Ressourcen
+90 - Vorlagen
 ```
 
 **The numeric prefixes are the real structure**; the words are decoration. A fork
@@ -101,24 +93,27 @@ replaces them there:
 | change the subject | `anderes Thema` |
 | easier / harder | `einfacher` / `schwieriger` |
 
-The last three are **free conversation only** → [[Workflow]]. They have no meaning
-in a lesson phase, where the material is fixed and the subject was decided in
-`/de lektüre`. A fork still has to translate them: they were missing from this table
-until 2026-09-14 and were documented only in prose, which is how a fork ends up with
-a system that works except for three commands nobody can say.
+These were said to a voice tutor that no longer exists. The table stays because the
+words are worth knowing and a fork that builds its own drill will want them.
 
 ### Field keys stay in English
 
 `type`, `term`, `sense`, `pos`, `article`, `inflection`, `translation`, `cefr`,
-`lektion`, `theme`, `example`, `source`.
+`unterricht`, `theme`, `example`, `source`.
 
-Two removals, for the same reason each time: **a field is worse than no field once
+Three removals, for the same reason each time: **a field is worse than no field once
 nothing writes it, because it reads as a feature that exists.**
 
 - `anki`, 2026-09-14. Nothing ever wrote it and nothing ever read it.
 - `status`, `error_count` and `last_error`, 2026-09-17. They were written only by the
-  closing block, which was retired that day → [[Lektionen]]. The two views that read
-  them went in the same edit.
+  closing block, which was retired that day. The two views that read them went in the
+  same edit.
+- `lektion`, 2026-12-05, with the lessons it pointed at. `unterricht` replaced it: the
+  date of the class a word came from. Notes older than that date have neither.
+
+`source` keeps its old values — `lektuere`, `voice-session`, `tutor-extra` — on notes
+written before 2026-12-05. They are historical labels now, not live tokens; new notes
+use `unterricht`.
 
 If a fork wants spaced repetition, the `obsidian-spaced-repetition` plugin works on
 the notes directly and needs no field of ours; exporting to a separate app means
@@ -133,17 +128,14 @@ spelling everywhere beats a localised schema. The *values* of `translation` are 
 - **Vocabulary and grammar notes.** The `translation` field, the explanations, the
   example sentences: all in the two real languages. They are study material, not
   instructions.
-- **Lesson notes and session notes.** Records of what happened, including the
-  stories in `{TARGET}` and the `## Notas` that are now the whole error log.
+- **Class notes.** Records of what happened: the canvas text verbatim, and the
+  corrections the teacher made.
 - **The learner's own preferences** in [[Lernprofil]], where they are statements
   about a person rather than instructions to a machine.
 
 ## Where to start reading
 
-1. [[Lektionen]] — the five-phase cycle. The system, and what changed on 2026-09-17.
-2. [[Kommando - Lektüre]] and the four other phase notes — one per phase.
-3. [[Kommando - Fertig]] — how a phase is marked done, which is the whole interface
-   between a voice session and this vault.
-4. [[Niveaus]] — what `cefr` means and who assigns it.
-5. [[Bedeutungen]] — one note per sense, and why the grammatical category is
+1. [[Unterricht]] — how a class turns into notes. The system.
+2. [[Niveaus]] — what `cefr` means and who assigns it.
+3. [[Bedeutungen]] — one note per sense, and why the grammatical category is
    never inferred.

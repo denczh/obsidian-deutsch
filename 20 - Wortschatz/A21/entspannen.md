@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: relajar, relajarse
 cefr: A21
-lektion: L001
 theme:
   - gesundheit
 example: Nach der Arbeit entspanne ich mich am liebsten mit einem Buch auf dem Sofa.

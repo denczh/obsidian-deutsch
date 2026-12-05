@@ -6,7 +6,6 @@ inflection: Fenster
 pos: noun
 translation: ventana
 cefr: A11
-lektion: L001
 theme:
   - wohnen
 example: Mach bitte das Fenster zu, es zieht.

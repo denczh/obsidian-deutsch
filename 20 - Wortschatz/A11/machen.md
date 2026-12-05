@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: hacer
 cefr: A11
-lektion: L001
 theme:
   - alltag
 example: Am Wochenende mache ich normalerweise nichts Besonderes.

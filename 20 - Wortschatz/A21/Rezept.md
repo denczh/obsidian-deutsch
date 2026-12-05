@@ -7,7 +7,6 @@ article: das
 inflection: "Rezepte"
 translation: "receta"
 cefr: A21
-lektion: L002
 theme: [essen-trinken]
 example: "Am Samstagmorgen steht Nadia in der Küche und schaut auf ein altes Rezept."
 source: lektuere

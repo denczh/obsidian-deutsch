@@ -6,7 +6,6 @@ inflection: Balkone
 pos: noun
 translation: balcón
 cefr: A12
-lektion: L001
 theme:
   - wohnen
 example: Im Sommer frühstücken wir fast jeden Morgen auf dem Balkon.

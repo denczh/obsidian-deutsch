@@ -7,7 +7,6 @@ article: die
 inflection: Decken
 translation: techo
 cefr: A12
-lektion: L001
 theme:
   - wohnen
 example: Von der Decke hängt eine Lampe, die zu tief für große Leute ist.

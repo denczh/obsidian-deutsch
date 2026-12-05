@@ -9,7 +9,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: "saber (a), gustar (de comida)"
 cefr: A12
-lektion: L002
 theme: [essen-trinken]
 example: "Schmeckt er dir?"
 source: lektuere

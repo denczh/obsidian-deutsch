@@ -1,0 +1,20 @@
+filters:
+  and:
+    - note.type == "vocab"
+    - note.unterricht != null
+views:
+  - type: table
+    name: Nach Unterricht
+    order:
+      - unterricht
+      - file.name
+      - cefr
+      - pos
+      - article
+      - translation
+      - example
+    sort:
+      - property: unterricht
+        direction: DESC
+      - property: file.name
+        direction: ASC

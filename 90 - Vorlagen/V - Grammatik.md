@@ -3,9 +3,9 @@ type: grammar
 rule: "{{title}}"
 category: verbs
 cefr: A11
-lektion: L001
+unterricht: "{{date:YYYY-MM-DD}}"
 theme: []
-source: voice-session
+source: unterricht
 created: "{{date:YYYY-MM-DD}}"
 ---
 

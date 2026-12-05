@@ -3,7 +3,6 @@ type: grammar
 rule: Possessivartikel meine
 category: adjectives
 cefr: A11
-lektion: L001
 theme: [wohnen]
 source: voice-session
 created: 2026-08-01

@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: decir
 cefr: A11
-lektion: L001
 theme:
   - alltag
 example: Sag mir bitte die Wahrheit, auch wenn sie unangenehm ist.

@@ -6,7 +6,6 @@ inflection: Regale
 pos: noun
 translation: estantería
 cefr: A12
-lektion: L001
 theme:
   - wohnen
 example: Die Bücher, die du suchst, stehen im obersten Regal links.

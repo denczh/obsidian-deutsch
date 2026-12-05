@@ -1,6 +1,6 @@
 ---
 type: profile
-updated: 2026-09-17
+updated: 2026-12-05
 lektionen_done: 0
 cefr_production: A12
 cefr_comprehension: A22
@@ -14,8 +14,8 @@ cefr_comprehension: A22
 
 > This file is the only authoritative source on calibration. Claude reads it when
 > generating every lesson prompt, so it does not need copying anywhere — with one
-> exception: [[Modus - Sprechen]] has a permanent prompt whose learner values have
-> to be refreshed by hand every 4-6 sessions.
+> exception is gone with the voice prompts it served: nothing is copied by hand any
+> more.
 
 ## Calibration
 
@@ -46,8 +46,7 @@ behind reality. If almost nothing does, it is ahead.
 
 > **This list is now maintained by hand.** Until 2026-09-17 an item left it by
 > reaching `status: known` through a closing block; there is no `status` any more, so
-> what moves a rule off this list is [[Kommando - Commit]] asking and being answered
-> → [[Lektionen]].
+> what moves a rule off this list is the teacher saying it has landed → [[Unterricht]].
 
 ## Pending, in suggested order
 
@@ -59,8 +58,9 @@ behind reality. If almost nothing does, it is ahead.
 
 **Dictated, not derived.** Until 2026-09-17 this section was filled from the `ERRORS`
 blocks and the full list lived in the notes and in `Schwachstellen`. Both are gone →
-[[Lektionen]]. What fills it now is the learner answering one question at
-[[Kommando - Commit]]: *what kept coming back this lesson?*
+the retirement of the cycle. What fills it now is the `## Fehler` section of each
+class note → [[Unterricht]]: the canvas shows Pedro's sentence and the teacher's
+correction over it, which is a better error log than the one the old system computed.
 
 An empty section is an honest one. A pattern written here that nobody actually
 noticed is worse than nothing, because it will be drilled.

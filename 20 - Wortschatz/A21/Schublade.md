@@ -6,7 +6,6 @@ inflection: Schubladen
 pos: noun
 translation: cajón
 cefr: A21
-lektion: L001
 theme:
   - wohnen
 example: Die Batterien liegen in der obersten Schublade rechts vom Herd.

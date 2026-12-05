@@ -6,7 +6,6 @@ inflection: Stühle
 pos: noun
 translation: silla
 cefr: A11
-lektion: L001
 theme:
   - wohnen
 example: Nimm dir einen Stuhl und setz dich zu uns an den Tisch.

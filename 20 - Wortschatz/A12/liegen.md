@@ -8,7 +8,6 @@ verbtyp: stark
 trennbar: false
 translation: estar tumbado, estar situado
 cefr: A12
-lektion: L001
 theme:
   - wohnen
 example: Zürich liegt am nördlichen Ende des Sees, ungefähr eine Stunde von hier.

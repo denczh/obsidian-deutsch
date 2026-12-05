@@ -6,7 +6,6 @@ inflection: Betten
 pos: noun
 translation: cama
 cefr: A11
-lektion: L001
 theme:
   - wohnen
 example: Nach dem langen Flug bin ich sofort ins Bett gegangen.

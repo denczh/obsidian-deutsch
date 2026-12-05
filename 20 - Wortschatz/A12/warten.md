@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: esperar
 cefr: A12
-lektion: L001
 theme:
   - alltag
 example: Ich warte schon seit zwanzig Minuten auf den Bus.

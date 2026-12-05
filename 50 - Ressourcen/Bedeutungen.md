@@ -1,6 +1,6 @@
 ---
 type: reference
-updated: 2026-09-17
+updated: 2026-12-05
 ---
 
 # One note, one sense
@@ -23,7 +23,7 @@ It is not optional and it is not inferred. It appears in three places:
   `**der Bahnsteig** · *noun* · Plural: *-e* · "andén"`
 
 It used to appear in a third place, the fourth column of every closing block. Blocks
-were retired on 2026-09-17 → [[Lektionen]].
+were retired on 2026-09-17.
 
 **`pos` belongs to the sense, not to the word.** The same word can be a noun in one
 meaning and a verb in another, and each meaning is its own note with its own `pos`.
@@ -64,7 +64,7 @@ them would ever reach a drill.
 
 > Each sense also used to carry its own `status` and `error_count`, and that was the
 > strongest form of the argument: you could record that *ceiling* was mastered and
-> *blanket* never once produced. Those fields went on 2026-09-17 → [[Lektionen]]. The
+> *blanket* never once produced. Those fields went on 2026-09-17. The
 > rule stands on the reasons that are left, which are enough.
 
 ### The fields that make it work
@@ -213,7 +213,7 @@ the article glued on stops matching a search for the word.
 > This section lived in `E-Mail-Format` until 2026-09-17, because it described the
 > columns of the closing block. The block is gone and the conventions are not: they
 > are how every note is written. They moved here rather than being deleted with their
-> old home → [[Lektionen]].
+> old home, `E-Mail-Format`.
 
 ## Who applies this
 
@@ -227,9 +227,9 @@ a note saying `techo`, recognised the collision and ran the procedure above. Ask
 GPT to disambiguate would have meant asking it about a vault it cannot see.
 
 Since 2026-09-17 the GPTs report nothing at all and every note is written here, so the
-question no longer arises → [[Lektionen]].
+question no longer arises.
 
-See [[Kommando - Lektüre]] for the create step.
+See [[Unterricht]] for the create step.
 
 ## Done: the three inherited cases
 

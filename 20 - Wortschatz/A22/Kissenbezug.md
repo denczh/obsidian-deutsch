@@ -6,7 +6,6 @@ inflection: Kissenbezüge
 pos: noun
 translation: funda de almohada
 cefr: A22
-lektion: L001
 theme:
   - wohnen
 example: Der Kissenbezug muss dringend gewaschen werden, er riecht schon.

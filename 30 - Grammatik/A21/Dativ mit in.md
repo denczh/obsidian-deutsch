@@ -3,7 +3,6 @@ type: grammar
 rule: Dativ mit in
 category: cases
 cefr: A21
-lektion: L001
 theme: [wohnen]
 source: voice-session
 created: 2026-08-01

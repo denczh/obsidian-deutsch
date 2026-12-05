@@ -7,7 +7,6 @@ article: "-"
 inflection: "-"
 translation: hay
 cefr: A11
-lektion: L001
 theme:
   - alltag
 example: In diesem Dorf gibt es nur einen Supermarkt und keine Apotheke.

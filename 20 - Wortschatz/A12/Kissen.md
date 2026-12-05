@@ -6,7 +6,6 @@ inflection: Kissen
 pos: noun
 translation: almohada, cojín
 cefr: A12
-lektion: L001
 theme:
   - wohnen
 example: Dieses Kissen ist viel zu weich, ich kann darauf nicht schlafen.

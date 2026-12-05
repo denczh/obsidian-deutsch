@@ -8,7 +8,6 @@ verbtyp: stark
 trennbar: false
 translation: estar sentado
 cefr: A12
-lektion: L001
 theme:
   - wohnen
 example: Wir saßen den ganzen Abend auf dem Balkon und redeten über alte Zeiten.

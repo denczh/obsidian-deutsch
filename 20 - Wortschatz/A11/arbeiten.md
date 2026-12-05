@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: trabajar
 cefr: A11
-lektion: L001
 theme:
   - beruf
 example: Meine Schwester arbeitet seit drei Jahren bei einer kleinen Firma in Zürich.

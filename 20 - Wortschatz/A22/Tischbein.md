@@ -6,7 +6,6 @@ inflection: Tischbeine
 pos: noun
 translation: pata de la mesa
 cefr: A22
-lektion: L001
 theme:
   - wohnen
 example: Ein Tischbein wackelt, ich muss die Schrauben nachziehen.

@@ -8,7 +8,6 @@ verbtyp: stark
 trennbar: false
 translation: dar; es gibt = hay
 cefr: A11
-lektion: L001
 theme:
   - alltag
 example: Der Kellner gab uns die Speisekarte und empfahl uns den Fisch.

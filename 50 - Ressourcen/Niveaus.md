@@ -74,7 +74,8 @@ There is no equivalent now, because lessons measure activity, not ability.
 
 **And since 2026-09-17, nothing measures mastery item by item at all.** `status`,
 `error_count` and `last_error` were removed with the closing block that wrote them,
-and `Schwachstellen` with them → [[Lektionen]].
+and `Schwachstellen` with them. Since 2026-12-05 the teacher measures it instead, out
+loud, in class → [[Unterricht]].
 
 So the honest position: the vault records *what was taught, when, and how hard the
 word is*. It records nothing about what stuck. If a definition of *I have improved* is
@@ -88,7 +89,7 @@ tell it how hard to speak. That is still the CEFR pair in [[Lernprofil]]:
 **production and comprehension.**
 
 It lives only there, it is the input when a prompt is generated, and it enters no
-vocabulary note. See [[Lektionen]] and [[Configuration]].
+vocabulary note. See [[Unterricht]] and [[Configuration]].
 
 ## History
 

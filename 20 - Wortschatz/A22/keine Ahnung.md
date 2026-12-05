@@ -7,7 +7,6 @@ article: "-"
 inflection: "-"
 translation: "ni idea"
 cefr: A22
-lektion: L002
 theme: [essen-trinken]
 example: "Oder Salz. Keine Ahnung."
 source: lektuere

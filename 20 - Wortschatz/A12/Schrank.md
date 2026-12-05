@@ -6,7 +6,6 @@ inflection: Schränke
 pos: noun
 translation: armario
 cefr: A12
-lektion: L001
 theme:
   - wohnen
 example: In meinem Schrank ist kein Platz mehr, ich muss endlich ausmisten.

@@ -6,7 +6,6 @@ inflection: Wände
 pos: noun
 translation: pared
 cefr: A12
-lektion: L001
 theme:
   - wohnen
 example: An der Wand hinter dem Sofa hängen drei kleine Bilder.

@@ -6,7 +6,6 @@ inflection: Lampen
 pos: noun
 translation: lámpara
 cefr: A11
-lektion: L001
 theme:
   - wohnen
 example: Über dem Esstisch hängt eine alte Lampe aus Messing.

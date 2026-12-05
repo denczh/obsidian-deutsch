@@ -8,7 +8,6 @@ verbtyp: stark
 trennbar: false
 translation: colgar, estar colgado
 cefr: A21
-lektion: L001
 theme:
   - wohnen
 example: Das Bild hing jahrelang an der Wand, bis wir es ins Schlafzimmer hängten.

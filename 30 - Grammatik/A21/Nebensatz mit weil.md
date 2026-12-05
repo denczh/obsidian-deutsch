@@ -3,7 +3,6 @@ type: grammar
 rule: Nebensatz mit weil
 category: word-order
 cefr: A21
-lektion: L002
 theme: [essen-trinken]
 source: lektuere
 created: 2026-09-14

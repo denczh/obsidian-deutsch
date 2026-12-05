@@ -7,7 +7,6 @@ article: "-"
 inflection: "-"
 translation: "casi"
 cefr: A12
-lektion: L002
 theme: [essen-trinken]
 example: "Ihre Großmutter hat es mit der Hand geschrieben, und man kann die Schrift fast nicht lesen."
 source: lektuere

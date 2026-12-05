@@ -6,7 +6,6 @@ inflection: Bilder
 pos: noun
 translation: cuadro, imagen
 cefr: A11
-lektion: L001
 theme:
   - wohnen
 example: An der Wand im Wohnzimmer hängt ein Bild von meinem Großvater.

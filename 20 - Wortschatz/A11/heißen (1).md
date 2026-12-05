@@ -9,7 +9,6 @@ verbtyp: stark
 trennbar: false
 translation: llamarse
 cefr: A11
-lektion: L001
 theme:
   - alltag
 example: Ihr Nachbar heißt Thomas, aber alle nennen ihn Tom.

@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: mostrar, enseñar
 cefr: A12
-lektion: L001
 theme:
   - alltag
 example: Zeig mir bitte auf der Karte, wo dein Dorf liegt.

@@ -8,7 +8,6 @@ verbtyp: stark
 trennbar: false
 translation: ser, estar
 cefr: A11
-lektion: L001
 theme:
   - alltag
 example: Als Kind war ich sehr schüchtern, aber jetzt bin ich viel offener.

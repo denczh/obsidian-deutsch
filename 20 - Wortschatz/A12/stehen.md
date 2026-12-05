@@ -8,7 +8,6 @@ verbtyp: stark
 trennbar: false
 translation: estar de pie, estar situado
 cefr: A12
-lektion: L001
 theme:
   - wohnen
 example: Vor dem Haus stand ein Mann, den ich noch nie gesehen hatte.

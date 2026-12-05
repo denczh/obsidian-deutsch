@@ -7,7 +7,6 @@ article: "-"
 inflection: "-"
 translation: "rico, sabroso"
 cefr: A12
-lektion: L002
 theme: [essen-trinken]
 example: "„Lecker“, sagt er."
 source: lektuere

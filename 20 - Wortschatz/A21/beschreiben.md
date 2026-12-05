@@ -8,7 +8,6 @@ verbtyp: stark
 trennbar: false
 translation: describir
 cefr: A21
-lektion: L001
 theme:
   - alltag
 example: Können Sie den Mann beschreiben, den Sie gestern gesehen haben?

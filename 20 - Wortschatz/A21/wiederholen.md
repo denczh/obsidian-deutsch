@@ -8,7 +8,6 @@ verbtyp: regelmäßig
 trennbar: false
 translation: repetir
 cefr: A21
-lektion: L001
 theme:
   - alltag
 example: Könnten Sie das bitte wiederholen? Ich habe Sie nicht richtig verstanden.
