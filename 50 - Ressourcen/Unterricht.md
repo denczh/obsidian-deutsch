@@ -1,6 +1,6 @@
 ---
 type: reference
-updated: 2026-12-05
+updated: 2026-12-15
 ---
 
 # From a class to the vault
@@ -9,8 +9,9 @@ updated: 2026-12-05
 
 **This is the whole system now.** One class a week with a private teacher on Preply,
 a canvas page per class, and a pass through it afterwards that turns what came up into
-notes. There are no phases, no gates, no generated prompts and no command: Pedro says
-what the class was, and Claude reads this note and does the work.
+notes. There are no phases, no gates and no generated prompts. There is one command,
+`/de`: it fetches the canvas page, checks it has not been filed already and then hands
+over to this note. It holds no rules of its own — **this note is the specification.**
 
 ## What replaced what
 
@@ -100,7 +101,8 @@ One per class, `10 - Unterricht/YYYY-MM-DD.md`, from `V - Unterricht`:
 ## What Claude does not do
 
 - **No drilling.** The teacher does that live, and the old drill is gone.
-- **No prompts, no skills, no commands.** Pedro says "here is this week's class" and
-  points at the URL.
+- **No prompts and no phases.** Pedro types `/de`, optionally with the canvas URL, or
+  says "here is this week's class". The skill behind `/de` only finds the page and
+  follows this note; if the two ever disagree, this note wins.
 - **No deciding what the next class covers.** That is the teacher's job now, and it is
   the main reason this is simpler.

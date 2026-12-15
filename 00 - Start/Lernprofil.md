@@ -1,7 +1,6 @@
 ---
 type: profile
-updated: 2026-12-05
-lektionen_done: 0
+updated: 2026-12-15
 cefr_production: A12
 cefr_comprehension: A22
 ---
@@ -10,12 +9,11 @@ cefr_comprehension: A22
 
 > `{TARGET}` = German · `{KNOWN}` = Spanish → [[Configuration]]
 
-**Current lesson:** L002 · **Updated:** 2026-09-17
+**Updated:** 2026-12-15 · one class a week with Matti on Preply → [[Unterricht]]
 
-> This file is the only authoritative source on calibration. Claude reads it when
-> generating every lesson prompt, so it does not need copying anywhere — with one
-> exception is gone with the voice prompts it served: nothing is copied by hand any
-> more.
+> This file is the only authoritative source on calibration. It used to feed the
+> generated voice prompts; those are gone, and it now records where Pedro is for anyone
+> who corrects him, Claude included.
 
 ## Calibration
 
@@ -30,11 +28,11 @@ The one thing a model cannot infer: **how hard to speak.**
 more than I can say is normal and that gap is the mechanism by which a dormant
 language comes back. **Never collapse the two into one number.**
 
-This pair is the only CEFR that enters a prompt. The `cefr` field on a vocabulary
+This pair is the learner's level. The `cefr` field on a vocabulary
 note is a different thing: the difficulty of that word. See [[Niveaus]].
 
-**Reviewed at every `/de commit`**, and only changed deliberately. If almost
-everything comes out right first time for three lessons running, production is
+**Reviewed after a class when the class note gives a reason**, and only changed
+deliberately. If almost everything comes out right first time for three classes running, production is
 behind reality. If almost nothing does, it is ahead.
 
 ## Seen, not consolidated
@@ -43,6 +41,8 @@ behind reality. If almost nothing does, it is ahead.
 - [[Dativ mit in]] — `in` + dative for location
 - [[Nebensatz mit weil]] — `weil` sends the verb to the end
 - [[Dativ mit schmecken]] — the food is the subject, the person is in the dative
+- [[Reflexive Verben]] — the pronoun changes with the subject (2026-12-09)
+- [[Reflexivpronomen im Dativ]] — *mich* or *mir* (2026-12-09)
 
 > **This list is now maintained by hand.** Until 2026-09-17 an item left it by
 > reaching `status: known` through a closing block; there is no `status` any more, so
@@ -68,16 +68,18 @@ noticed is worse than nothing, because it will be drilled.
 - **Possessive agreement with gender** — *Mein Tür* → *Meine Tür* (2026-08-01).
   See [[Possessivartikel meine]].
 
-## Recent themes (last five lessons)
+## Recent themes (last five classes)
 
-Filled from the lesson notes. `/de lektüre` skips the last two.
+Filled from the class notes in `10 - Unterricht/`.
 
-- `essen-trinken` — Essen und Trinken (2026-09-14, L002)
-- `wohnen` — Haus und Wohnung (2026-08-01, L001)
+- `freizeit` — Freizeit (2026-12-09, reflexive Verben)
+- `alltag` — Alltag (2026-12-05, trennbare Verben)
+- `essen-trinken` — Essen und Trinken (2026-09-14, old cycle)
+- `wohnen` — Haus und Wohnung (2026-08-01, old cycle)
 
 ## Preferences
 
-These shape every generated prompt. They are instructions, not decoration.
+Written for the retired voice tutor; they still hold for any correction Claude gives.
 
 - Correction batched, not after every sentence.
 - Grammar explained in `{KNOWN}` while production is below B1.
@@ -89,6 +91,3 @@ These shape every generated prompt. They are instructions, not decoration.
   if it is specific and the sentence was finished and correct.
 - **My mid-sentence pauses are not the end of my turn.** I speak slowly because my
   production level is low. Wait. (2026-08-01)
-
-> Those last two are the ones that have to be restored every single time a prompt
-> is rewritten. They are what makes a session usable.

@@ -1,6 +1,6 @@
 ---
 type: reference
-updated: 2026-09-07
+updated: 2026-12-15
 ---
 
 # Themes
@@ -23,16 +23,15 @@ Use exactly these tokens, one spelling, the same discipline as the `cefr` tokens
 | `gesundheit` | Gesundheit | salud |
 | `wohnen` | Haus und Wohnung | casa y vivienda |
 | `reisen` | Reisen und Urlaub | viajes y vacaciones |
+| `freizeit` | Freizeit und Interessen | tiempo libre e intereses |
 
 Extend the list when a lesson produces a theme that does not fit — but **add it
 here first.** A token invented on the fly is an orphan tag.
 
 ## How the themes are used
 
-`/de lektüre` offers three themes at the start of a lesson and skips the ones used
-in the last two lessons, so a story does not land on the same ground twice in a
-row. The `{TARGET}` column is the name; the `{KNOWN}` one is what goes in
-parentheses while the production level is low.
+Nothing chooses a theme in advance any more: the teacher does. The class note gets the
+themes its class was about in `thema`.
 
-A theme also becomes the `theme` field of every note the lesson creates, which is
+A theme also becomes the `theme` field of every note the class creates, which is
 what makes [[Nach Thema.base|Nach Thema]] usable later.
