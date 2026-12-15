@@ -39,9 +39,8 @@ geben*. Eso es lo que la hace una frase y no una conjugación de [[geben]].
 
 Nota propia desde el 2026-09-12. Antes vivía explicada dentro de [[geben]], que es
 un verbo con el significado de *dar*: **una construcción fija no es una acepción de
-su verbo.** Separarla significa que puede caer en un drill por sí sola y acumular
-sus propios errores, que es exactamente lo que hace falta con la traducción de
-*hay*.
+su verbo.** Separarla le da su propio nivel, su propio ejemplo y su propia entrada en las
+vistas, que es exactamente lo que hace falta con la traducción de *hay*.
 
 ## Verwandt
 

@@ -25,7 +25,7 @@ Use exactly these tokens, one spelling, the same discipline as the `cefr` tokens
 | `reisen` | Reisen und Urlaub | viajes y vacaciones |
 | `freizeit` | Freizeit und Interessen | tiempo libre e intereses |
 
-Extend the list when a lesson produces a theme that does not fit — but **add it
+Extend the list when a class produces a theme that does not fit — but **add it
 here first.** A token invented on the fly is an orphan tag.
 
 ## How the themes are used

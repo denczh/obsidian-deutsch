@@ -1,6 +1,6 @@
 ---
 type: dashboard
-updated: 2026-12-05
+updated: 2026-12-15
 ---
 
 # Dashboard
@@ -8,8 +8,8 @@ updated: 2026-12-05
 > `{TARGET}` = German · `{KNOWN}` = Spanish · `{LEARNER}` = Pedro → [[Configuration]]
 
 **One class a week with a private teacher, and this vault keeps the vocabulary.**
-How a class becomes notes: **[[Unterricht]]**. That note is the whole system; Claude
-reads it and does the work.
+How a class becomes notes: **[[Unterricht]]**. That note is the whole system; `/de`
+fetches the canvas and Claude follows it.
 
 ## Views
 
@@ -40,9 +40,3 @@ reads it and does the work.
 
 **The one rule:** every note has exactly one home. Type decides the folder, `cefr` is a
 subfolder of type, and theme and class date are fields — never folders.
-
-## What this replaced
-
-A five-phase cycle with its own commands, generated prompts and voice drills on the
-phone, retired on 2026-12-05 → [[Unterricht]]. It produced the 73 notes that are here
-and taught the conventions they follow. What it could not produce was a teacher.

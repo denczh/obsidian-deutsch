@@ -62,7 +62,7 @@ created: 2026-08-02
 
 **La `e` de más**, como en [[arbeiten]]: la raíz acaba en `-t`, así que *du wart**e**st*, *er wart**e**t*, *wart**e**te*.
 
-*Warte!* es lo que le digo al tutor para que se calle cuando me corta a media frase.
+*Warte!* / *Warten Sie!* sirve para pedir que te dejen terminar la frase.
 
 ## Verwandt
 

@@ -60,7 +60,7 @@ created: 2026-08-02
 
 Doble irregularidad ortográfica: `be-` inseparable, así que **no hay `ge-`**, y la raíz acaba en `-t`, así que **se intercala una `e`** como en [[arbeiten]]. El participio queda *hat bedeutet*, idéntico a la 3ª persona del presente.
 
-*Was bedeutet ...?* es el comando que uso con el tutor para pedir el significado de una palabra sin salir de la conversación.
+*Was bedeutet ...?* sirve para pedir el significado de una palabra sin salir del alemán.
 
 ## Verwandt
 

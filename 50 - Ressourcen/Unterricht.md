@@ -13,17 +13,12 @@ notes. There are no phases, no gates and no generated prompts. There is one comm
 `/de`: it fetches the canvas page, checks it has not been filed already and then hands
 over to this note. It holds no rules of its own — **this note is the specification.**
 
-## What replaced what
+## Why a teacher
 
-Until 2026-12-05 this vault ran a five-phase cycle — a story, a vocabulary drill, a
-listening phase, a translation drill, a commit — with its own prompts on the phone and
-six specification notes. It is gone, and so is everything that existed only to serve
-it. What survives is the part that was never about the cycle: **one note per sense of
-one word**, filed by its difficulty, with a real sentence under it.
-
-The teacher now does what the cycle did badly — choosing what to teach, in what order,
-and correcting out loud. The vault goes back to being what it is good at: a record of
-every word, searchable, with the gender attached.
+The teacher chooses what to teach, in what order, and corrects out loud. The vault
+does what it is good at: a record of every word, searchable, with the gender attached
+and **one note per sense of one word**, filed by its difficulty, with a real sentence
+under it.
 
 ## The material
 
@@ -60,7 +55,7 @@ makes the vault grow with words nobody met.
 
 ## The rules that did not change
 
-These are the part of the old system worth keeping, and they are not negotiable:
+These are not negotiable:
 
 - **One note, one sense** → [[Bedeutungen]]. Check whether `term` already exists before
   creating anything. A second sense means two notes, `Term (1)` and `Term (2)`.
@@ -77,14 +72,11 @@ These are the part of the old system worth keeping, and they are not negotiable:
 
 ## The one new field
 
-`unterricht: YYYY-MM-DD` — the date of the class the word came from. It replaces
-`lektion`, which was deleted with the lessons it pointed at. Notes from before
-2026-12-05 have neither, and that is correct: they came from a system that no longer
-exists.
+`unterricht: YYYY-MM-DD` — the date of the class the word came from. Notes from before
+2026-12-05 do not have it, and that is correct.
 
-`source` keeps its old values on old notes — `lektuere`, `voice-session`,
-`tutor-extra`, `manual` — which are now historical labels. New notes use
-`source: unterricht`.
+New notes use `source: unterricht`. Older notes keep the value they were filed with;
+it is provenance, not a live token.
 
 ## The class note
 
@@ -94,13 +86,12 @@ One per class, `10 - Unterricht/YYYY-MM-DD.md`, from `V - Unterricht`:
 - **the text of the page, verbatim**, under its heading. It is the provenance: if a
   note looks wrong later, the original is there.
 - the list of what was created, with links,
-- and the one section the old system never had anywhere useful: **what Pedro got wrong
-  in class**. The canvas usually shows it — his sentence, the teacher's correction over
+- and **what Pedro got wrong in class**. The canvas usually shows it — his sentence, the teacher's correction over
   it. That is the error log, in prose, and it is worth more than any field.
 
 ## What Claude does not do
 
-- **No drilling.** The teacher does that live, and the old drill is gone.
+- **No drilling.** The teacher does that live.
 - **No prompts and no phases.** Pedro types `/de`, optionally with the canvas URL, or
   says "here is this week's class". The skill behind `/de` only finds the page and
   follows this note; if the two ever disagree, this note wins.

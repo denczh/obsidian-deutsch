@@ -56,11 +56,9 @@ cefr:        difficulty OF THIS SENSE, not the learner's level. One of twelve:
              A11 A12 A21 A22 B11 B12 B21 B22 C11 C12 C21 C22
              Decides the folder. One spelling, always. A common sense can be
              A11 and an advanced sense of the same word B21, in two folders.
-lektion:     L001, L002, ... which lesson THIS SENSE entered in
-source:      lektuere      -> from a lesson story (/de lektüre)
-             voice-session -> said in conversation (VOCAB block)
-             tutor-extra   -> added by the tutor, never said (EXTRA block)
-             manual        -> added by hand, never said
+unterricht:  YYYY-MM-DD, date of the class THIS SENSE came from
+source:      unterricht -> from a class (older notes keep earlier values)
+             manual     -> added by hand
 theme:       [alltag, reisen, ...]  -> see "50 - Ressourcen/Themenliste"
 example:     a real sentence in the target language, in context, using THIS
              sense

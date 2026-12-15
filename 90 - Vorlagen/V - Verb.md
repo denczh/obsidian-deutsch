@@ -77,7 +77,7 @@ inflection:  irregular 3rd person (if any), Praeteritum, Perfekt WITH auxiliary
 verbtyp:     regelmäßig | stark | gemischt | modal
 trennbar:    true if the prefix separates (aufräumen, umsteigen, anfangen)
 cefr:        difficulty of the verb, one of the twelve tokens
-source:      lektuere | voice-session | tutor-extra | manual
+source:      unterricht | manual
 
 Praeteritum is only worth filling in for verbs actually used in the past when
 speaking: sein, haben, the modals, and the frequent strong verbs. In regular

@@ -61,7 +61,7 @@ created: 2026-08-02
 
 Existe un `wieder holen` separable, con el acento en `wieder`, que significa *volver a traer algo*. No es el mismo verbo y no lo vas a necesitar.
 
-Es el comando que le digo al tutor para que repita más despacio.
+*Können Sie das bitte wiederholen?* sirve para pedir que te repitan algo en clase.
 
 ## Verwandt
 

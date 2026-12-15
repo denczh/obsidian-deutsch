@@ -28,7 +28,7 @@ dos: es el caso de libro de *una nota, una acepción*.
 
 Nota separada el 2026-09-12, al establecer la regla. Antes las dos acepciones
 vivían en una sola nota y la segunda estaba solo mencionada en el cuerpo — así que
-nunca habría aparecido en un drill ni habría podido acumular errores propios.
+no tenía nivel, ejemplo ni entrada propia en ninguna vista.
 
 **`A21`, no `A12`.** *Techo* es vocabulario de una habitación y entra pronto;
 *manta* es más específico. La acepción común no se vuelve más difícil por que

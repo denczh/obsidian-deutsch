@@ -11,7 +11,7 @@ views:
       - type
       - pos
       - sense
-      - lektion
+      - unterricht
       - translation
     sort:
       - property: cefr

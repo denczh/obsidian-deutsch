@@ -11,8 +11,7 @@ cefr_comprehension: A22
 
 **Updated:** 2026-12-15 · one class a week with Matti on Preply → [[Unterricht]]
 
-> This file is the only authoritative source on calibration. It used to feed the
-> generated voice prompts; those are gone, and it now records where Pedro is for anyone
+> This file is the only authoritative source on calibration. It records where Pedro is for anyone
 > who corrects him, Claude included.
 
 ## Calibration
@@ -44,9 +43,7 @@ behind reality. If almost nothing does, it is ahead.
 - [[Reflexive Verben]] — the pronoun changes with the subject (2026-12-09)
 - [[Reflexivpronomen im Dativ]] — *mich* or *mir* (2026-12-09)
 
-> **This list is now maintained by hand.** Until 2026-09-17 an item left it by
-> reaching `status: known` through a closing block; there is no `status` any more, so
-> what moves a rule off this list is the teacher saying it has landed → [[Unterricht]].
+A rule leaves this list when the teacher says it has landed.
 
 ## Pending, in suggested order
 
@@ -56,14 +53,11 @@ behind reality. If almost nothing does, it is ahead.
 
 ## Recurring mistakes to watch
 
-**Dictated, not derived.** Until 2026-09-17 this section was filled from the `ERRORS`
-blocks and the full list lived in the notes and in `Schwachstellen`. Both are gone →
-the retirement of the cycle. What fills it now is the `## Fehler` section of each
-class note → [[Unterricht]]: the canvas shows Pedro's sentence and the teacher's
-correction over it, which is a better error log than the one the old system computed.
+Filled from the `## Fehler` section of each class note → [[Unterricht]]: the canvas
+shows Pedro's sentence and the teacher's correction over it.
 
 An empty section is an honest one. A pattern written here that nobody actually
-noticed is worse than nothing, because it will be drilled.
+noticed is worse than nothing, because it will be corrected for.
 
 - **Possessive agreement with gender** — *Mein Tür* → *Meine Tür* (2026-08-01).
   See [[Possessivartikel meine]].
@@ -74,20 +68,19 @@ Filled from the class notes in `10 - Unterricht/`.
 
 - `freizeit` — Freizeit (2026-12-09, reflexive Verben)
 - `alltag` — Alltag (2026-12-05, trennbare Verben)
-- `essen-trinken` — Essen und Trinken (2026-09-14, old cycle)
-- `wohnen` — Haus und Wohnung (2026-08-01, old cycle)
+- `essen-trinken` — Essen und Trinken (2026-09-14)
+- `wohnen` — Haus und Wohnung (2026-08-01)
 
 ## Preferences
 
-Written for the retired voice tutor; they still hold for any correction Claude gives.
+How I want to be corrected — in class or by Claude.
 
 - Correction batched, not after every sentence.
 - Grammar explained in `{KNOWN}` while production is below B1.
 - I would rather talk a lot and be corrected briefly than be taught.
-- No written exercises and no homework in voice phases: I am walking.
 - **No empty validation.** No "Genau", "Super" or equivalent as a turn opener.
   Being told I am right when I am not does not encourage me — it irritates me and
-  it costs the tutor my trust in every correction that follows. Praise only works
+  it costs whoever corrects me my trust in every correction that follows. Praise only works
   if it is specific and the sentence was finished and correct.
 - **My mid-sentence pauses are not the end of my turn.** I speak slowly because my
   production level is low. Wait. (2026-08-01)

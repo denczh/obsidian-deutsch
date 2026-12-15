@@ -1,6 +1,6 @@
 ---
 type: reference
-updated: 2026-12-05
+updated: 2026-12-15
 ---
 
 # One note, one sense
@@ -15,15 +15,13 @@ Every vocabulary note carries **`pos`**, and it is one of nine closed tokens:
 
 `noun` · `verb` · `adj` · `adv` · `prep` · `conj` · `pron` · `num` · `phrase`
 
-It is not optional and it is not inferred. It appears in three places:
+It is not optional and it is not inferred. It appears in two places:
 
 - **the `pos` field**, which is what the views filter and sort on
 - **the opening line of the note body**, so it is visible without opening the
   Properties panel:
   `**der Bahnsteig** · *noun* · Plural: *-e* · "andén"`
 
-It used to appear in a third place, the fourth column of every closing block. Blocks
-were retired on 2026-09-17.
 
 **`pos` belongs to the sense, not to the word.** The same word can be a noun in one
 meaning and a verb in another, and each meaning is its own note with its own `pos`.
@@ -33,8 +31,8 @@ meaning and a verb in another, and each meaning is its own note with its own `po
 A note describes **one meaning**. If a word has two unrelated meanings, it gets two
 notes.
 
-This is not tidiness. Each sense has its own difficulty, its own lesson, its own
-error count and its own mastery:
+This is not tidiness. Each sense has its own difficulty, its own example and its own
+class:
 
 ```yaml
 # 20 - Wortschatz/A12/Decke (1).md
@@ -44,7 +42,6 @@ pos: noun
 article: die
 translation: "techo"
 cefr: A12
-lektion: L001
 ```
 
 ```yaml
@@ -55,17 +52,12 @@ pos: noun
 article: die
 translation: "manta"
 cefr: A21
-lektion: L004
 ```
 
-Same word, two folders, two lessons, two independent entries. Merged into one note,
-that collapses: one difficulty would be applied to both meanings, and only one of
-them would ever reach a drill.
+Same word, two folders, two independent entries. Merged into one note, that
+collapses: one difficulty would be applied to both meanings, and only one of them
+would ever get an example sentence.
 
-> Each sense also used to carry its own `status` and `error_count`, and that was the
-> strongest form of the argument: you could record that *ceiling* was mastered and
-> *blanket* never once produced. Those fields went on 2026-09-17. The
-> rule stands on the reasons that are left, which are enough.
 
 ### The fields that make it work
 
@@ -105,7 +97,7 @@ Gaps are correct; a reused number silently makes two different things look like 
 same thing in the history.
 
 There is **no `sense_number` field.** The number lives in the title and nothing
-filters on it. A field written once and read never is the mistake `anki` was.
+filters on it. A field written once and read never is a field nobody needs.
 
 #### What this costs, and what pays for it
 
@@ -123,7 +115,7 @@ filename is in `{KNOWN}`.
 What replaces it: **`sense` stops being decoration and becomes the only
 machine-readable carrier of the meaning.** It was redundant with the title before;
 now it is not. That is why [[Nach Niveau.base|Nach Niveau]] shows it as a column, and
-why the `/de commit` check that no two notes share a `term` without both carrying a
+why the check after each class that no two notes share a `term` without both carrying a
 `sense` matters more than it did: an empty `sense` on `heißen (2)` now leaves nothing anywhere that says
 what it means.
 
@@ -172,14 +164,14 @@ note. If it behaves as a unit, it is a unit.
 ### When a second sense arrives
 
 The common case is a word that lived happily with one sense for months and then
-turns up in a story meaning something else. The procedure, in order:
+turns up in a class meaning something else. The procedure, in order:
 
 1. **Rename the existing note** to `Term (1)` and fill its `sense` field. It was
    there first, so it is `(1)` — the new arrival never takes the number.
 2. **Update every link to it.** Renaming inside Obsidian does this automatically and
    preserves any alias; an agent editing files has to do it by hand. A link left
    pointing at the old bare title becomes a broken link, and broken links are the
-   one thing `/de commit` checks for.
+   one thing the check after each class looks for.
 3. **Create the new note** as `Term (2)`, in the folder its own `cefr` dictates —
    which is often not the same folder as sense 1.
 4. **Cross-link them** under `## Verwandt`, both ways, and say in one clause how to
@@ -210,24 +202,12 @@ to have. `inflection` is filled according to the category:
 `Bahnsteig`, never `der Bahnsteig` — the article has its own field, and a term with
 the article glued on stops matching a search for the word.
 
-> This section lived in `E-Mail-Format` until 2026-09-17, because it described the
-> columns of the closing block. The block is gone and the conventions are not: they
-> are how every note is written. They moved here rather than being deleted with their
-> old home, `E-Mail-Format`.
 
 ## Who applies this
 
-**The agent, at note-creation time**, because only the agent can see what already
-exists in the vault. A voice skill cannot: it has never read the vault, and it never
-will.
-
-That was the argument for the closing block carrying **no sense column**: the GPT
-reported `Decke | die | -n | noun | manta` and the agent looked up `term: Decke`, found
-a note saying `techo`, recognised the collision and ran the procedure above. Asking the
-GPT to disambiguate would have meant asking it about a vault it cannot see.
-
-Since 2026-09-17 the GPTs report nothing at all and every note is written here, so the
-question no longer arises.
+**Claude, at note-creation time**, because only something that has read the vault can
+see that `term: Decke` already exists with another meaning, and run the procedure
+above.
 
 See [[Unterricht]] for the create step.
 
@@ -247,9 +227,8 @@ that the rule earns its keep: the everyday meaning stays where it was and the ra
 one moves up, instead of one difficulty being applied to both.
 
 The `Decke` case shows what was actually lost before: *manta* existed only as a
-sentence in the body of another note. It could never have appeared in a drill,
-could never have accumulated its own errors, and could never have been marked
-mastered.
+sentence in the body of another note. It had no level, no example and no row in
+any view of its own.
 
 The two tombstones the split left behind, `Decke.md` and `heißen.md`, were deleted
 on 2026-09-14.

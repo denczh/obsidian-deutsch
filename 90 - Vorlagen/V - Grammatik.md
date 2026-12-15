@@ -32,7 +32,7 @@ INSTRUCTIONS. The body stays in the two real languages.
 category: verbs | cases | word-order | prepositions | adjectives | syntax |
           pronunciation
 cefr:     difficulty of the rule, one of the twelve tokens. Decides the folder.
-lektion:  which lesson introduced it.
+unterricht: date of the class that introduced it.
 
 Only these four sections, in this order. "Achtung" is for the exception, or for
 the mistake the learner actually made.
