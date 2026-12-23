@@ -9,7 +9,7 @@ translation: "tener mucho que hacer"
 cefr: A21
 unterricht: 2026-12-09
 theme: [alltag]
-example: ""
+example: "Diese Woche habe ich viel zu tun."
 source: unterricht
 created: 2026-12-15
 ---
@@ -18,10 +18,10 @@ created: 2026-12-15
 
 ## Beispiel
 
-- **DE:** 
-- **ES:** 
+- **DE:** Diese Woche habe ich viel zu tun.
+- **ES:** Esta semana tengo mucho que hacer.
 
-> Salió suelta en el canvas, sin frase.
+> Salió suelta el 2026-12-09; la frase es de la clase del 2026-12-23.
 
 ## Verwandt
 

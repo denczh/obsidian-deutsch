@@ -1,6 +1,6 @@
 ---
 type: profile
-updated: 2026-12-15
+updated: 2026-12-23
 cefr_production: A12
 cefr_comprehension: A22
 ---
@@ -9,7 +9,7 @@ cefr_comprehension: A22
 
 > `{TARGET}` = German · `{KNOWN}` = Spanish → [[Configuration]]
 
-**Updated:** 2026-12-15 · one class a week with Matti on Preply → [[Unterricht]]
+**Updated:** 2026-12-23 · one class a week with Matti on Preply → [[Unterricht]]
 
 > This file is the only authoritative source on calibration. It records where Pedro is for anyone
 > who corrects him, Claude included.
@@ -42,6 +42,9 @@ behind reality. If almost nothing does, it is ahead.
 - [[Dativ mit schmecken]] — the food is the subject, the person is in the dative
 - [[Reflexive Verben]] — the pronoun changes with the subject (2026-12-09)
 - [[Reflexivpronomen im Dativ]] — *mich* or *mir* (2026-12-09)
+- [[Akkusativ nur im Maskulinum]] — only the masculine article changes (2026-12-23)
+- [[Adjektivendungen im Nominativ]] — *ein deutscher* / *der deutsche* (2026-12-23)
+- [[Nebensatz mit wenn]] — `wenn` sends the verb to the end (2026-12-23)
 
 A rule leaves this list when the teacher says it has landed.
 
@@ -66,6 +69,7 @@ noticed is worse than nothing, because it will be corrected for.
 
 Filled from the class notes in `10 - Unterricht/`.
 
+- `alltag`, `wohnen` — Alltag, Haus und Wohnung (2026-12-23, kaputte Heizung, Akkusativ)
 - `freizeit` — Freizeit (2026-12-09, reflexive Verben)
 - `alltag` — Alltag (2026-12-05, trennbare Verben)
 - `essen-trinken` — Essen und Trinken (2026-09-14)
