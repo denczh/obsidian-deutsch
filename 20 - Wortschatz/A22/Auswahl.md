@@ -7,7 +7,7 @@ article: die
 inflection: "-"
 translation: "variedad, surtido"
 cefr: A22
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [einkaufen]
 example: ""
 source: unterricht

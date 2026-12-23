@@ -9,7 +9,7 @@ verbtyp: stark
 trennbar: false
 translation: "beber, tomar"
 cefr: A11
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [essen-trinken]
 example: "Wenn die Heizung kaputt ist, trinke ich Suppe."
 source: unterricht

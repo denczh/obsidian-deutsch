@@ -3,7 +3,7 @@ type: grammar
 rule: Adjektivendungen im Nominativ
 category: adjectives
 cefr: A22
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [alltag]
 source: unterricht
 created: 2026-12-23

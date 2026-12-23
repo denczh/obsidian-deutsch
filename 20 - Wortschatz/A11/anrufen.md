@@ -9,7 +9,7 @@ verbtyp: stark
 trennbar: true
 translation: "llamar (por teléfono)"
 cefr: A11
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [alltag]
 example: "Ich könnte den Vermieter anrufen."
 source: unterricht

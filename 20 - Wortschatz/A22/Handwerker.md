@@ -7,7 +7,7 @@ article: der
 inflection: "Handwerker"
 translation: "técnico, operario"
 cefr: A22
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [wohnen]
 example: "Ich brauche einen Handwerker."
 source: unterricht

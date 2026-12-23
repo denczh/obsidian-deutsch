@@ -7,7 +7,7 @@ article: der
 inflection: "Schinken"
 translation: "jamón"
 cefr: A12
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [essen-trinken]
 example: ""
 source: unterricht

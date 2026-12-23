@@ -7,7 +7,7 @@ article: "-"
 inflection: "-"
 translation: "alemán"
 cefr: A11
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [alltag]
 example: "Auf welches deutsche Essen freust du dich am meisten?"
 source: unterricht

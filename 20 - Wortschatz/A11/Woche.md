@@ -7,7 +7,7 @@ article: die
 inflection: "-n"
 translation: "semana"
 cefr: A11
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [alltag]
 example: "Diese Woche habe ich viel zu tun."
 source: unterricht

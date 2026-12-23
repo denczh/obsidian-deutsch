@@ -7,7 +7,7 @@ article: die
 inflection: "-en"
 translation: "calefacción"
 cefr: A21
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [wohnen]
 example: "Wenn die Heizung kaputt ist, trinke ich Suppe."
 source: unterricht

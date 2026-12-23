@@ -7,7 +7,7 @@ article: "-"
 inflection: "-"
 translation: "cuando, si"
 cefr: A21
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [alltag]
 example: "Wenn die Heizung kaputt ist, trinke ich Suppe."
 source: unterricht

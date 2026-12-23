@@ -7,7 +7,7 @@ article: die
 inflection: "-en"
 translation: "agencia"
 cefr: A22
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [wohnen]
 example: "Ich könnte die Agentur anrufen."
 source: unterricht

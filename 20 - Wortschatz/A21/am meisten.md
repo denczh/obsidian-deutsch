@@ -7,7 +7,7 @@ article: "-"
 inflection: "-"
 translation: "lo que más, más que nada"
 cefr: A21
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [freizeit]
 example: "Ich freue mich am meisten darauf, in Madrid spazieren zu gehen."
 source: unterricht

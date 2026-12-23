@@ -7,7 +7,7 @@ article: "-"
 inflection: "kälter, am kältesten"
 translation: "frío"
 cefr: A11
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [alltag]
 example: "Es ist kalt."
 source: unterricht

@@ -7,7 +7,7 @@ article: der
 inflection: "Ursprünge"
 translation: "origen"
 cefr: B11
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [alltag]
 example: ""
 source: unterricht

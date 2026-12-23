@@ -7,7 +7,7 @@ article: die
 inflection: "-en"
 translation: "reunión (de trabajo)"
 cefr: A22
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [beruf]
 example: ""
 source: unterricht

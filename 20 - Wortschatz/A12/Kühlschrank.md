@@ -7,7 +7,7 @@ article: der
 inflection: "Kühlschränke"
 translation: "nevera, frigorífico"
 cefr: A12
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [wohnen]
 example: "Wenn der Kühlschrank nicht richtig funktioniert, kann ich ihn reparieren."
 source: unterricht

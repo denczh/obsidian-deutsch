@@ -3,7 +3,7 @@ type: grammar
 rule: Nebensatz mit wenn
 category: word-order
 cefr: A21
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [wohnen]
 source: unterricht
 created: 2026-12-23

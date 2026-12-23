@@ -9,7 +9,7 @@ verbtyp: modal
 trennbar: false
 translation: "poder, saber (hacer)"
 cefr: A11
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [alltag]
 example: "Wenn der Kühlschrank nicht richtig funktioniert, kann ich ihn reparieren."
 source: unterricht

@@ -3,7 +3,7 @@ type: grammar
 rule: Akkusativ nur im Maskulinum
 category: cases
 cefr: A12
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [wohnen]
 source: unterricht
 created: 2026-12-23

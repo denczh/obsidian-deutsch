@@ -7,7 +7,7 @@ article: die
 inflection: "-n"
 translation: "patata"
 cefr: A11
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [essen-trinken]
 example: ""
 source: unterricht

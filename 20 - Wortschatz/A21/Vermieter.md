@@ -7,7 +7,7 @@ article: der
 inflection: "Vermieter"
 translation: "casero, arrendador"
 cefr: A21
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [wohnen]
 example: "Ich könnte den Vermieter anrufen."
 source: unterricht

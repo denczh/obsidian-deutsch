@@ -7,7 +7,7 @@ article: "-"
 inflection: "-"
 translation: "correcto, bien"
 cefr: A12
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [alltag]
 example: "Wenn der Kühlschrank nicht richtig funktioniert, kann ich ihn reparieren."
 source: unterricht

@@ -21,7 +21,7 @@ created: 2026-12-15
 - **DE:** Diese Woche habe ich viel zu tun.
 - **ES:** Esta semana tengo mucho que hacer.
 
-> Salió suelta el 2026-12-09; la frase es de la clase del 2026-12-23.
+> Salió suelta el 2026-12-09; la frase es de la clase del 2026-12-16.
 
 ## Verwandt
 

@@ -7,7 +7,7 @@ article: der
 inflection: "Sweater"
 translation: "jersey"
 cefr: A21
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [alltag]
 example: ""
 source: unterricht
@@ -21,7 +21,7 @@ created: 2026-12-23
 - **DE:** 
 - **ES:** 
 
-> En el canvas aparece *ein Sweater* como objeto directo → duda anotada en la clase del 2026-12-23.
+> En el canvas aparece *ein Sweater* como objeto directo → duda anotada en la clase del 2026-12-16.
 
 ## Verwandt
 

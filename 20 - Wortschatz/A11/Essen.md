@@ -7,7 +7,7 @@ article: das
 inflection: "Essen"
 translation: "comida"
 cefr: A11
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [essen-trinken]
 example: "Auf welches deutsche Essen freust du dich am meisten?"
 source: unterricht

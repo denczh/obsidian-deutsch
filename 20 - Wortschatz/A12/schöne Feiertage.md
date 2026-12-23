@@ -7,7 +7,7 @@ article: "-"
 inflection: "-"
 translation: "felices fiestas"
 cefr: A12
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [familie]
 example: "Schöne Feiertage und guten Rutsch ins neue Jahr!"
 source: unterricht

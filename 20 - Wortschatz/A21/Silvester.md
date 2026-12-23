@@ -7,7 +7,7 @@ article: ""
 inflection: "-"
 translation: "Nochevieja"
 cefr: A21
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [freizeit]
 example: "Mit wem triffst du dich an Silvester?"
 source: unterricht

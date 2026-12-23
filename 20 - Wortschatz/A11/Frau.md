@@ -7,7 +7,7 @@ article: die
 inflection: "-en"
 translation: "mujer, esposa"
 cefr: A11
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [familie]
 example: "An Silvester treffe ich mich mit meiner Frau und meinen Söhnen."
 source: unterricht

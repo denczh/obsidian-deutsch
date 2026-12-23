@@ -7,7 +7,7 @@ article: der
 inflection: "Ernteüberschüsse"
 translation: "excedente de cosecha"
 cefr: C11
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [essen-trinken]
 example: ""
 source: unterricht

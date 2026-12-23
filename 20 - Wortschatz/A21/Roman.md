@@ -7,7 +7,7 @@ article: der
 inflection: "-e"
 translation: "novela"
 cefr: A21
-unterricht: 2026-12-23
+unterricht: 2026-12-16
 theme: [freizeit]
 example: ""
 source: unterricht
